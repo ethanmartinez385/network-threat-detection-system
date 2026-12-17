@@ -1,0 +1,26 @@
+# Virtual environment
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE configuration
+.idea/
+
+# Environment variables
+.env
+
+# Network captures and private logs
+*.pcap
+*.pcapng
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!reports/.gitkeep
+
+# Generated reports
+reports/*
